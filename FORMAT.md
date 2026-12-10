@@ -238,8 +238,13 @@ option yet; the message says what support it needs. Supported today:
 `Network=host` (single-container entries; the page is served on its own port
 of the Node, and is open to the home network there), GPUs (`AddDevice` of
 `/dev/dri`), the tunnel device every Tunnel needs (`AddDevice=/dev/net/tun`),
-`AddCapability`, `Sysctl`, `UserNS`, `NoNewPrivileges=false`, and folders of
-the Node other than the Podman socket and `/run/dbus`.
+`AddCapability`, `Sysctl`, `UserNS`, `NoNewPrivileges=false`, folders of the
+Node other than the Podman socket and `/run/dbus`, and what a Service needs to
+run its own containers and virtual machines (Maître's ADR 0013):
+`AddDevice=/dev/kvm`, `AddDevice=/dev/fuse` and `Unmask=/sys/fs/cgroup` (that
+value only; the Node then runs the container under its own SELinux type for
+this). `SecurityLabelNested` is not needed for a Podman inside a container,
+and is refused.
 
 ## Device settings
 
