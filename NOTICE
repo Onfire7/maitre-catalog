@@ -112,49 +112,52 @@ selfh.st/icons by selfh.st (https://github.com/selfhst/icons), Creative Commons 
 Converted entries
 =================
 
-Big Bear CasaOS, Copyright (c) 2023 Big Bear Enterprises, LLC (https://github.com/bigbeartechworld/big-bear-casaos), MIT License:
-  bookstack: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/bookstack/docker-compose.yml, MIT
-  changedetection: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/changedetection-io/docker-compose.yml, MIT
-  code-server: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/code-server/docker-compose.yml, MIT
-  dashy: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/dashy-v4/docker-compose.yml, MIT
-  docmost: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/docmost/docker-compose.yml, MIT
-  dokuwiki: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/dokuwiki/docker-compose.yml, MIT
-  drawio: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/drawio/docker-compose.yml, MIT
-  filebrowser: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/filebrowser/docker-compose.yml, MIT
-  focalboard: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/focalboard/docker-compose.yml, MIT
-  ghost: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/ghost/docker-compose.yml, MIT
-  gotify: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/gotify/docker-compose.yml, MIT
-  grocy: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/grocy/docker-compose.yml, MIT
-  healthchecks: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/healthchecks/docker-compose.yml, MIT
-  hedgedoc: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/hedgedoc/docker-compose.yml, MIT
-  heimdall: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/heimdall/docker-compose.yml, MIT
-  homarr: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/homarr-v2/docker-compose.yml, MIT
-  homepage: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/homepage/docker-compose.yml, MIT
-  it-tools: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/it-tools/docker-compose.yml, MIT
-  jellystat: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/jellystat/docker-compose.yml, MIT
-  joplin: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/joplin/docker-compose.yml, MIT
-  kitchenowl: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/kitchenowl/docker-compose.yml, MIT
-  librespeed: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/librespeed/docker-compose.yml, MIT
-  lychee: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/lychee/docker-compose.yml, MIT
-  mealie: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/mealie/docker-compose.yml, MIT
-  mosquitto: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/mosquitto/docker-compose.yml, MIT
-  nocodb: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/nocodb/docker-compose.yml, MIT
-  ntfy: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/ntfysh/docker-compose.yml, MIT
-  ollama: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/ollama-cpu/docker-compose.yml, MIT
-  open-webui: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/open-webui/docker-compose.yml, MIT
-  pairdrop: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/pairdrop/docker-compose.yml, MIT
-  paperless-ngx: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/38d1be50898ddb9f609c6bfcc26347dd41310378/Apps/paperless-ngx/docker-compose.yml, MIT
-  planka: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/planka-v2/docker-compose.yml, MIT
-  privatebin: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/privatebin/docker-compose.yml, MIT
-  readeck: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/readeck/docker-compose.yml, MIT
-  speedtest-tracker: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/speedtest-tracker/docker-compose.yml, MIT
-  stirling-pdf: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/stirling-pdf/docker-compose.yml, MIT
-  tandoor: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/tandoor/docker-compose.yml, MIT
-  umami: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/umami/docker-compose.yml, MIT
-  vikunja: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/vikunja-v2/docker-compose.yml, MIT
-  wallos: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/wallos/docker-compose.yml, MIT
-  wikijs: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/wikijs/docker-compose.yml, MIT
-  wordpress: converted from https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/wordpress-v7/docker-compose.yml, MIT
+Big Bear CasaOS, Copyright (c) 2023 Big Bear Enterprises, LLC (https://github.com/ReCasaOS/big-bear-casaos), MIT License.
+  The original repository, https://github.com/bigbeartechworld/big-bear-casaos,
+  is private since November 2026. The commits cited are kept in the fork named.
+
+  bookstack: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/bookstack/docker-compose.yml, MIT
+  changedetection: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/changedetection-io/docker-compose.yml, MIT
+  code-server: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/code-server/docker-compose.yml, MIT
+  dashy: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/dashy-v4/docker-compose.yml, MIT
+  docmost: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/docmost/docker-compose.yml, MIT
+  dokuwiki: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/dokuwiki/docker-compose.yml, MIT
+  drawio: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/drawio/docker-compose.yml, MIT
+  filebrowser: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/filebrowser/docker-compose.yml, MIT
+  focalboard: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/focalboard/docker-compose.yml, MIT
+  ghost: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/ghost/docker-compose.yml, MIT
+  gotify: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/gotify/docker-compose.yml, MIT
+  grocy: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/grocy/docker-compose.yml, MIT
+  healthchecks: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/healthchecks/docker-compose.yml, MIT
+  hedgedoc: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/hedgedoc/docker-compose.yml, MIT
+  heimdall: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/heimdall/docker-compose.yml, MIT
+  homarr: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/homarr-v2/docker-compose.yml, MIT
+  homepage: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/homepage/docker-compose.yml, MIT
+  it-tools: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/it-tools/docker-compose.yml, MIT
+  jellystat: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/jellystat/docker-compose.yml, MIT
+  joplin: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/joplin/docker-compose.yml, MIT
+  kitchenowl: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/kitchenowl/docker-compose.yml, MIT
+  librespeed: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/librespeed/docker-compose.yml, MIT
+  lychee: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/lychee/docker-compose.yml, MIT
+  mealie: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/mealie/docker-compose.yml, MIT
+  mosquitto: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/mosquitto/docker-compose.yml, MIT
+  nocodb: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/nocodb/docker-compose.yml, MIT
+  ntfy: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/ntfysh/docker-compose.yml, MIT
+  ollama: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/ollama-cpu/docker-compose.yml, MIT
+  open-webui: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/open-webui/docker-compose.yml, MIT
+  pairdrop: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/pairdrop/docker-compose.yml, MIT
+  paperless-ngx: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/38d1be50898ddb9f609c6bfcc26347dd41310378/Apps/paperless-ngx/docker-compose.yml, MIT
+  planka: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/planka-v2/docker-compose.yml, MIT
+  privatebin: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/privatebin/docker-compose.yml, MIT
+  readeck: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/readeck/docker-compose.yml, MIT
+  speedtest-tracker: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/speedtest-tracker/docker-compose.yml, MIT
+  stirling-pdf: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/stirling-pdf/docker-compose.yml, MIT
+  tandoor: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/tandoor/docker-compose.yml, MIT
+  umami: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/umami/docker-compose.yml, MIT
+  vikunja: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/vikunja-v2/docker-compose.yml, MIT
+  wallos: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/wallos/docker-compose.yml, MIT
+  wikijs: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/wikijs/docker-compose.yml, MIT
+  wordpress: converted from https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/wordpress-v7/docker-compose.yml, MIT
 
 CasaOS AppStore by IceWhale Technology (https://github.com/IceWhaleTech/CasaOS-AppStore), Apache License 2.0:
   actual-budget: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/ActualBudget/docker-compose.yml, Apache-2.0

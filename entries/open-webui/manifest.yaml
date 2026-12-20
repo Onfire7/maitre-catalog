@@ -28,7 +28,7 @@ health:
   http: /health
 source:
   from: casaos
-  url: https://github.com/bigbeartechworld/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/open-webui/docker-compose.yml
+  url: https://github.com/ReCasaOS/big-bear-casaos/blob/05e3501e90017f2eb74d29f5d5bef13c3615a0af/Apps/open-webui/docker-compose.yml
   licence: MIT
   converted: '2026-10-29'
   icon:

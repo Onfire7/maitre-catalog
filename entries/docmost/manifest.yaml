@@ -47,7 +47,7 @@ components:
     wait_healthy: true
 source:
   from: casaos
-  url: https://github.com/bigbeartechworld/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/docmost/docker-compose.yml
+  url: https://github.com/ReCasaOS/big-bear-casaos/blob/9196c7c34f9cb6ce801aa0fd8747c5356dd138fa/Apps/docmost/docker-compose.yml
   licence: MIT
   converted: '2026-11-02'
   icon:
