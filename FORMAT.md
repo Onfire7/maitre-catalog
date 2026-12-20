@@ -51,8 +51,11 @@ volumes:                     # named data dirs; placed at <pool>/<service>/<name
     path: /config
   - name: media
     path: /media
-    size: large              # small | medium | large: hint for Tier choice
+    size: large              # small | medium | large: shown beside the volume; it places nothing
     shared: true             # suggest a folder the user picks, shared with other Services (decision 175)
+  - name: cache
+    path: /var/cache/app
+    scratch: cache           # cache | temporary: data the app can make again (see below)
 settings:                    # asked at install, available to the template as {{ .Settings.KEY }}
   - key: TZ
     label: Time zone
@@ -84,6 +87,36 @@ them, so such a component's own volumes mount with Podman's `U` option,
 `Volume={{ .Volumes.data }}:/data:Z,U`, which chowns the folder to the
 container's user at start. Shared folders (`:z`) are left as they are. The
 image's `config.User` says which images need it; a Compose file never does.
+
+### Scratch volumes
+
+A volume whose data the app can make again says so with `scratch:` (Maître's
+decision 335). Such data changes all the time and is worth nothing once
+lost, so protecting it wastes Drives and, under parity, weakens recovery for
+the Node's other Drives. A scratch volume goes to the Fleet's Scratch Space,
+which has no protection, when the Node has a Drive in it, and to the Default
+Space otherwise; the person may still pick another Space, and the Console
+warns them when they do.
+
+- `scratch: cache` is kept across restarts, updates, and a removal that
+  keeps data: a Nix store, a package cache, downloaded models.
+- `scratch: temporary` is emptied by the Node every time the Service
+  starts, before its containers: a `/tmp` too large to hold in memory, build
+  output. In a Service of several containers it is emptied when the Service
+  starts, not when one container restarts on its own.
+
+For both kinds:
+
+- **The app must start correctly from an empty volume.** A move to another
+  Node leaves scratch volumes behind, and they start empty there.
+- A scratch volume cannot be `shared`: a shared volume is a folder of the
+  person's own files.
+- An emptied volume keeps its folder and the folder's owner.
+- Small throwaway files need no volume: `Tmpfs=/tmp` in the template keeps
+  them in memory.
+
+A Maître Server from before this field ignores it and treats the volume as
+any other.
 
 ## Several containers
 
