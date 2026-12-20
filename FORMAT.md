@@ -71,6 +71,7 @@ settings:                    # asked at install, available to the template as {{
     default: generate        # made up at install: 32 letters and digits
 health:
   http: /health              # or `cmd: ...`
+shell: [/bin/ash, -l]        # optional: the shell a Terminal opens (see below)
 source:                      # only for an entry converted or imported from elsewhere
   from: compose              # compose | casaos | hand
   url: https://...           # the file it came from
@@ -136,6 +137,7 @@ components:
   - name: machine-learning
     image: ...
     egress: true             # keeps a route out when the network is internal
+    shell: [/bin/bash, -l]   # optional: the shell a Terminal opens in this container
 network: internal            # optional: the Service's network has no route out
 web:
   component: server          # which container serves the page; required
@@ -153,6 +155,24 @@ a Compose file's named volumes. The agent writes them as
 `<service>-<name>.volume`, and a container's `Volume=`, `Mount=` and
 `Network=` references to them follow. Every `.container` file must be a
 component's template.
+
+## Terminal shell
+
+A Terminal is a shell a trusted device opens inside one of a Service's
+containers (Maître's ADR 0011). `shell:` is optional and names that shell:
+an absolute program followed by its arguments, as in `[/bin/ash, -l]`. The
+Node tries, in order, the entry's `shell:`, a shell set in the Service's
+Configuration, `/bin/bash` and `/bin/sh`. If none exists in the container,
+the Node says the container has no shell.
+
+Declare it only when an image has neither `/bin/bash` nor `/bin/sh`, or
+when a different shell suits it better, such as an Alpine image's
+`/bin/ash`. An entry with one container declares it at the top, beside
+`health:`. An entry with several containers declares it on each component
+and never at the top. The checks refuse a `shell:` at the top of such an
+entry, and a program that is not an absolute path.
+
+A Maître Server from before this field ignores it.
 
 ## Icons
 
