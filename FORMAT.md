@@ -3,6 +3,7 @@
 `manifest.yaml`, one per entry:
 
 ```yaml
+requires: 1                  # optional: the manifest format the entry needs (see below)
 id: jellyfin                 # [a-z0-9-], unique, also the Service's default name
 name: Jellyfin
 summary: one line shown in lists
@@ -173,6 +174,30 @@ and never at the top. The checks refuse a `shell:` at the top of such an
 entry, and a program that is not an absolute path.
 
 A Maître Server from before this field ignores it.
+
+## Required format
+
+Every Console reads this Catalog from git, so an entry reaches Maître
+Desktops of every age, old ones included. The manifest parser ignores
+fields it does not know. An older Desktop would therefore misread an
+entry that relies on a newer field, for example one that moved from
+`web:` to `pages:`.
+
+`requires:` is optional and names the manifest format the entry needs.
+Raise it when an entry starts to use a field that older code would
+misread. A Desktop that does not know that format lists the entry under
+the Catalog's problems ("needs a newer Maître Desktop") and leaves it
+out, instead of offering it wrongly. Leave it out, or set it to `1`,
+when any Desktop reads the entry correctly.
+
+| Format | Since | Fields |
+| ------ | ----- | ------ |
+| 1 | the first Desktop that reads `requires:` | everything above |
+
+When Maître learns a field that older code would misread, it raises its
+own format number. The row added here then names the field, and every
+entry using it sets `requires:` to that number. A field that older code
+can simply ignore, like `shell:`, needs no new format.
 
 ## Icons
 
