@@ -1,0 +1,6 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network={{ .Network }}
+Volume={{ .Volumes.config }}:/config:Z
+Volume={{ .Volumes.music }}:/music:z,ro

@@ -1,0 +1,33 @@
+id: metube
+name: MeTube
+summary: 'A web page for yt-dlp: paste a link from YouTube or a thousand other sites and get the video or its audio.'
+description: |
+  MeTube downloads videos and their audio with yt-dlp from YouTube and the
+  many other sites it knows, a single video or a whole playlist or channel, in
+  the quality and format you choose. Downloads go to the shared Downloads
+  folder, where Files and Jellyfin can see them. MeTube has no login.
+icon: icon.svg
+category: media
+image: ghcr.io/alexta69/metube:2026.12.25@sha256:15d846d0d1f1aefc49f8b8e1f975023bd5701a1c9d3e2c45c6005f26196232df
+version: "2026.12.25"
+project: https://github.com/alexta69/metube
+exposure: private
+own_login: false
+web:
+  port: 8081
+  path: /
+volumes:
+  - name: downloads
+    path: /downloads
+    shared: true
+health:
+  http: /
+source:
+  from: compose
+  url: https://github.com/alexta69/metube/blob/2026.12.25/README.md
+  licence: AGPL-3.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/metube.svg

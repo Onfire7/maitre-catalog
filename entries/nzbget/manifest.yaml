@@ -1,0 +1,42 @@
+id: nzbget
+name: NZBGet
+summary: 'Downloads from Usenet: a fast, light NZB downloader that repairs and unpacks what it fetches.'
+description: |
+  NZBGet downloads from Usenet servers. Give it an NZB file, or let Sonarr and
+  Radarr send them, and it downloads, checks, repairs and unpacks the result into
+  the shared Downloads folder. It is lighter than SABnzbd, also in the Catalog.
+
+  Its login is nzbget, password tegbzn6789, until you change them under
+  Settings, Security. Add your Usenet provider under Settings, News-Servers.
+icon: icon.svg
+category: media
+image: docker.io/linuxserver/nzbget:26.3.20261225@sha256:481dd915f49ab3f83cc3b139d3b5f9e2464fcac0f20f82fe947263b73b0e9c97
+version: 26.3.20261225
+project: https://github.com/nzbgetcom/nzbget
+exposure: private
+own_login: true
+web:
+  port: 6789
+  path: /
+volumes:
+  - name: config
+    path: /config
+  - name: downloads
+    path: /downloads
+    shared: true
+settings:
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Nzbget/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/nzbget.svg

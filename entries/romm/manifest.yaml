@@ -1,0 +1,89 @@
+id: romm
+name: RomM
+summary: 'Organize a collection of retro game ROMs, with covers and details filled in, and play them in the browser.'
+description: |
+  RomM scans a library of game ROMs for over 400 platforms, fills in covers,
+  screenshots and details, and plays many of them in the browser through
+  EmulatorJS and Ruffle. It keeps saves and states, handles multi-disc games,
+  patches and manuals, and has accounts for each person you share it with.
+
+  For its library, pick the shared folder that holds your ROMs, one folder per
+  platform (roms/gba, roms/snes, ...), so you can add games from Files. Make
+  the administrator on the first visit.
+
+  Metadata comes from Hasheous with no key. IGDB, ScreenScraper, SteamGridDB
+  and RetroAchievements fill in more once you give their keys, all optional.
+icon: icon.svg
+category: media
+version: 4.9.2
+project: https://github.com/rommapp/romm
+exposure: private
+own_login: true
+web:
+  port: 8080
+  path: /
+  component: app
+volumes:
+  - name: assets
+    path: /romm/assets
+  - name: config
+    path: /romm/config
+  - name: library
+    path: /romm/library
+    size: large
+    shared: true
+  - name: mysql
+    path: /var/lib/mysql
+  - name: redis_data
+    path: /redis-data
+  - name: resources
+    path: /romm/resources
+    size: medium
+settings:
+  - key: DB_PASSWD
+    label: Database password
+    type: password
+    default: generate
+  - key: ROMM_AUTH_SECRET_KEY
+    label: Sign-in key
+    type: password
+    default: generate
+    format: hex
+    bytes: 32
+  - key: IGDB_CLIENT_ID
+    label: IGDB client ID (optional; api-docs.igdb.com/#account-creation)
+    type: text
+  - key: IGDB_CLIENT_SECRET
+    label: IGDB client secret (optional)
+    type: password
+  - key: SCREENSCRAPER_USER
+    label: ScreenScraper user name (optional)
+    type: text
+  - key: SCREENSCRAPER_PASSWORD
+    label: ScreenScraper password (optional)
+    type: password
+  - key: STEAMGRIDDB_API_KEY
+    label: SteamGridDB API key (optional)
+    type: password
+  - key: RETROACHIEVEMENTS_API_KEY
+    label: RetroAchievements API key (optional)
+    type: password
+health:
+  http: /api/heartbeat
+components:
+  - name: app
+    image: docker.io/rommapp/romm:4.9.2@sha256:c81778afcafe7c865bdf156d1c62349aec3dfca3aca5ec0d6c2c2e8bfa9fb071
+    after:
+      - db
+  - name: db
+    image: docker.io/library/mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
+    wait_healthy: true
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/RomM/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/romm.svg

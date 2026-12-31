@@ -1,0 +1,38 @@
+id: ombi
+name: Ombi
+summary: 'Lets the people you share Plex, Emby or Jellyfin with ask for films and shows, and sends the requests to Sonarr and Radarr.'
+description: |
+  Ombi gives the people you share a media server with a page to ask for films
+  and TV shows. It signs them in with their Plex, Emby or Jellyfin account, and
+  passes approved requests to Sonarr and Radarr. The first visit runs its setup
+  wizard, which makes the administrator. Jellyseerr and Overseerr, also in the
+  Catalog, do the same; Ombi is for those who prefer it.
+icon: icon.svg
+category: media
+image: docker.io/linuxserver/ombi:4.53.10@sha256:d493ea6aeeb50f92e22c6c0c9ef70b630b0b2cc7446aa999b056631bb3c115cc
+version: 4.53.10
+project: https://github.com/Ombi-app/Ombi
+exposure: private
+own_login: true
+web:
+  port: 3579
+  path: /
+volumes:
+  - name: config
+    path: /config
+settings:
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Ombi/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/ombi.svg

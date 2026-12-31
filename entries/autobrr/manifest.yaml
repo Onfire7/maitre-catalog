@@ -1,0 +1,38 @@
+id: autobrr
+name: autobrr
+summary: 'Watches trackers'' IRC announce channels and sends matching torrents to your client the moment they appear.'
+description: |
+  autobrr follows the announce channels that torrent trackers run on IRC, and
+  RSS feeds, and when a release matches one of your filters it sends it straight
+  to qBittorrent, Deluge, Transmission, Sonarr or Radarr, usually seconds after
+  upload. Make your account on the first visit, then add your trackers, an IRC
+  network and a download client.
+icon: icon.svg
+category: media
+image: ghcr.io/autobrr/autobrr:v1.94.0@sha256:f2349a4f6065a77123495195e1b6f4055817488f846b0515a749c5d2d5ead0a4
+version: 1.94.0
+project: https://github.com/autobrr/autobrr
+exposure: private
+own_login: true
+web:
+  port: 7474
+  path: /
+volumes:
+  - name: config
+    path: /config
+settings:
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /api/healthz/liveness
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Autobrr/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/autobrr.svg

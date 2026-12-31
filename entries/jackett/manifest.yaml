@@ -1,0 +1,41 @@
+id: jackett
+name: Jackett
+summary: 'Searches torrent trackers for Sonarr, Radarr and Lidarr: one indexer address for hundreds of sites.'
+description: |
+  Jackett turns the search pages of hundreds of public and private torrent
+  trackers into one Torznab address that Sonarr, Radarr, Lidarr and the torrent
+  clients can ask. Add your trackers in its page, then copy each one's Torznab
+  address and the API key into the app that should search it. Prowlarr, also in
+  the Catalog, does the same job and fills the apps in for you.
+icon: icon.svg
+category: media
+image: docker.io/linuxserver/jackett:0.25.360@sha256:298f143e1bc6e16153e662a63ef91ed72d9f033140afe9b123188af24517b0d3
+version: 0.25.360
+project: https://github.com/Jackett/Jackett
+exposure: private
+own_login: false
+web:
+  port: 9117
+  path: /
+volumes:
+  - name: config
+    path: /config
+  - name: downloads
+    path: /downloads
+    shared: true
+settings:
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Jackett/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/jackett.svg

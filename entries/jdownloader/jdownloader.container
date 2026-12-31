@@ -1,0 +1,11 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network={{ .Network }}
+Environment=GROUP_ID=1000
+Environment="MYJDOWNLOADER_EMAIL={{ .Settings.MYJDOWNLOADER_EMAIL }}"
+Environment="MYJDOWNLOADER_PASSWORD={{ .Settings.MYJDOWNLOADER_PASSWORD }}"
+Environment="TZ={{ .Settings.TZ }}"
+Environment=USER_ID=1000
+Volume={{ .Volumes.config }}:/config:Z
+Volume={{ .Volumes.downloads }}:/output:z

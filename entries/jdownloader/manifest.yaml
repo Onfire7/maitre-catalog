@@ -1,0 +1,52 @@
+id: jdownloader
+name: JDownloader 2
+summary: 'The JDownloader 2 download manager, used in the browser: its own window, shown through a web VNC page.'
+description: |
+  JDownloader 2 downloads from file hosts, video sites and link lists, with
+  link grabbing, captcha help, premium accounts and unpacking. This Service runs
+  its desktop window in a browser page through VNC; finished downloads go to the
+  shared Downloads folder.
+
+  To control it from the MyJDownloader site or apps too, sign in to your
+  MyJDownloader account in its Settings, or give the account at install.
+
+  JDownloader itself is freeware, not open source. The image that runs it,
+  by jlesage, is MIT licensed.
+icon: icon.png
+category: media
+image: docker.io/jlesage/jdownloader-2:v26.12.2@sha256:77052c3f0523ca7f2401ba63761cb7cc12f4a9816a75af543f0f967af36523d2
+version: 26.12.2
+project: https://github.com/jlesage/docker-jdownloader-2
+exposure: private
+own_login: false
+web:
+  port: 5800
+  path: /
+volumes:
+  - name: config
+    path: /config
+  - name: downloads
+    path: /output
+    shared: true
+settings:
+  - key: MYJDOWNLOADER_EMAIL
+    label: MyJDownloader account email (optional)
+    type: text
+  - key: MYJDOWNLOADER_PASSWORD
+    label: MyJDownloader account password (optional)
+    type: password
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/JDownloader2/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/png/jdownloader.png

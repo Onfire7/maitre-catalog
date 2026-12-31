@@ -1,0 +1,39 @@
+id: suwayomi
+name: Suwayomi
+summary: 'Read and download manga in the browser, from the sources of Tachiyomi''s and Mihon''s extensions.'
+description: |
+  Suwayomi is a server for the extensions of Tachiyomi and Mihon, the Android
+  manga readers: install sources from its extension list, follow series in a
+  library, read in the browser and download chapters to keep. Mihon and its
+  forks can sync with it too. It has no login until you set one under Settings,
+  Server.
+icon: icon.svg
+category: media
+image: ghcr.io/suwayomi/suwayomi-server:v2.4.2373-stable@sha256:7e25953e143c890417d1e69426281c6e8e470cca208b1cbdca684e8236c2bb13
+version: 2.4.2373
+project: https://github.com/Suwayomi/Suwayomi-Server
+exposure: private
+own_login: false
+web:
+  port: 4567
+  path: /
+volumes:
+  - name: data
+    path: /home/suwayomi/.local/share/Tachidesk
+    size: medium
+settings:
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /
+source:
+  from: compose
+  url: https://github.com/Suwayomi/Suwayomi-Server-docker/blob/a44c088ba9c80879fb23c2822cb28ace33f153e1/docker-compose.yml
+  licence: MPL-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/suwayomi.svg

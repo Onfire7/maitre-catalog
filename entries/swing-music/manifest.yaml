@@ -1,0 +1,37 @@
+id: swing-music
+name: Swing Music
+summary: 'A good-looking music player and streaming server for your own music files.'
+description: |
+  Swing Music plays the music in a shared folder from any browser: albums,
+  artists and folders, playlists, lyrics, daily mixes made from what you play,
+  and scrobbling to Last.fm. For its music, pick the shared folder that holds
+  your library; Swing Music only reads it. Make the administrator on the first
+  visit.
+icon: icon.svg
+category: media
+image: ghcr.io/swingmx/swingmusic:v2.1.13@sha256:51c971c0f7861f80817151d584755c3441f197ca9230e48376366a9055cbe23a
+version: 2.1.13
+project: https://github.com/swingmx/swingmusic
+exposure: private
+own_login: true
+web:
+  port: 1970
+  path: /
+volumes:
+  - name: config
+    path: /config
+  - name: music
+    path: /music
+    size: large
+    shared: true
+health:
+  http: /
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/SwingMusic/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: selfh.st/icons
+    licence: CC-BY-4.0
+    url: https://raw.githubusercontent.com/selfhst/icons/d040c8a974cf543814b1fc10f403ebe0614295fd/svg/swing-music.svg
