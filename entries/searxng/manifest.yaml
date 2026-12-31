@@ -1,0 +1,56 @@
+id: searxng
+name: SearXNG
+summary: A private search engine that asks Google, Bing, DuckDuckGo and many others for you, without tracking or ads.
+description: |
+  SearXNG sends your searches to dozens of search engines at once and
+  shows their results together, without ads. The engines see the Node
+  ask, not you: SearXNG keeps no record of what you search, sends no
+  cookies of yours, and can open result images through itself. It
+  searches the web, images, videos, news, maps, music, science and more,
+  with the engines and preferences you choose.
+
+  Set it as your browser's search engine from its page. It has no
+  accounts; its preferences are kept in your browser.
+icon: icon.svg
+category: tools
+version: 2026.12.29-66aa12c6f
+project: https://github.com/searxng/searxng
+exposure: private
+web:
+  port: 8080
+  path: /
+  component: app
+volumes:
+  - name: config
+    path: /etc/searxng
+    size: small
+  - name: cache
+    path: /var/cache/searxng
+    scratch: cache
+  - name: valkey
+    path: /data
+    scratch: cache
+settings:
+  - key: SEARXNG_SECRET
+    label: Secret key
+    type: password
+    default: generate
+health:
+  http: /healthz
+components:
+  - name: app
+    image: docker.io/searxng/searxng:2026.12.29-66aa12c6f@sha256:98cd9865379b7e9140baffe5f2f6682a707ace5360c1f8dc4b47ae94f3790fa8
+    after:
+      - valkey
+  - name: valkey
+    image: docker.io/valkey/valkey:9-alpine@sha256:63acba13b60aa26caba528dd1db935fc635607daf043cd49f76162187059784c
+    wait_healthy: true
+source:
+  from: compose
+  url: https://github.com/searxng/searxng/blob/66aa12c6f5fa1a76d4be1918c6c1cd296f18a749/container/docker-compose.yml
+  licence: AGPL-3.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/searxng.svg

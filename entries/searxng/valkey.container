@@ -1,0 +1,9 @@
+[Container]
+Image={{ .Image }}
+Exec='valkey-server' '--save' '300' '1' '--save' '60' '1000' '--loglevel' 'warning'
+HealthCmd=["valkey-cli","ping"]
+HealthInterval=5s
+HealthTimeout=3s
+HealthRetries=10
+HealthStartupInterval=1s
+Volume={{ .Volumes.valkey }}:/data:Z

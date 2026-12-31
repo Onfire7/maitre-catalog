@@ -1,0 +1,58 @@
+id: miniflux
+name: Miniflux
+summary: A minimalist reader for RSS and Atom feeds, fast and without distractions.
+description: |
+  Miniflux follows the feeds of the sites, blogs, podcasts and YouTube
+  channels you choose and shows what is new as a plain, quick list. It
+  can fetch the full article when a feed has only a summary, strips
+  trackers, and keeps your place across devices. Many mobile and desktop
+  feed apps can use it as their server through its Fever and Google
+  Reader APIs.
+
+  Sign in with the administrator name and password from this Service's
+  settings.
+icon: icon.svg
+category: tools
+version: 2.3.7
+project: https://github.com/miniflux/v2
+exposure: private
+own_login: true
+web:
+  port: 8080
+  path: /
+  component: app
+volumes:
+  - name: postgres
+    path: /var/lib/postgresql
+settings:
+  - key: ADMIN_USERNAME
+    label: Administrator name
+    type: text
+    default: admin
+  - key: ADMIN_PASSWORD
+    label: Administrator password
+    type: password
+    default: generate
+  - key: DB_PASSWORD
+    label: Database password
+    type: password
+    default: generate
+health:
+  http: /healthcheck
+components:
+  - name: app
+    image: docker.io/miniflux/miniflux:2.3.7@sha256:7dee4a95e5b8a954f95568d5ac9dac4571e7ff41a4432cbe9d59d5f8e4b0a58a
+    after:
+      - db
+  - name: db
+    image: docker.io/library/postgres:18@sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc
+    wait_healthy: true
+source:
+  from: compose
+  url: https://github.com/miniflux/v2/blob/2.3.7/contrib/docker-compose/basic.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/miniflux.svg

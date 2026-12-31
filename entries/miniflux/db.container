@@ -1,0 +1,9 @@
+[Container]
+Image={{ .Image }}
+HealthCmd=["pg_isready","-U","miniflux"]
+HealthInterval=10s
+HealthStartPeriod=30s
+Environment=POSTGRES_DB=miniflux
+Environment="POSTGRES_PASSWORD={{ .Settings.DB_PASSWORD }}"
+Environment=POSTGRES_USER=miniflux
+Volume={{ .Volumes.postgres }}:/var/lib/postgresql:Z

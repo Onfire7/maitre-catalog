@@ -1,0 +1,49 @@
+id: gatus
+name: Gatus
+summary: A status page that checks your sites and services and tells you when one goes down, set up in one file.
+description: |
+  Gatus checks the addresses you list every minute or so, over HTTP, TCP,
+  DNS, ICMP and more, and judges each answer by conditions you write: the
+  status code, the response time, the body, the certificate's expiry. Its
+  page shows each check's history and uptime, and it can alert you by
+  email, ntfy, Gotify, Discord, Slack, Telegram and many others.
+
+  It starts with one check, of its own page. Add yours to config.yaml, in
+  this Service's config folder (Files, then Services); Gatus picks up the
+  change by itself. Another Service of the Fleet is at
+  http://<its name>.local and its own port. Its page has no login.
+icon: icon.svg
+category: tools
+version: 5.38.0
+project: https://github.com/TwiN/gatus
+exposure: private
+web:
+  port: 8080
+  path: /
+  component: app
+volumes:
+  - name: config
+    path: /config
+    size: small
+  - name: data
+    path: /data
+    size: small
+health:
+  http: /health
+components:
+  - name: app
+    image: docker.io/twinproduction/gatus:v5.38.0@sha256:085ed63da963728965d00a3c78aa6167e3bf135218485b893201758e079e8415
+    after:
+      - config
+  - name: config
+    image: docker.io/library/busybox:1.38.0-musl@sha256:d08c8fa1bd2ff48a2e28bab531d5076edf66eed42730a526557206210ebe529c
+    wait_healthy: true
+source:
+  from: compose
+  url: https://github.com/TwiN/gatus/blob/v5.38.0/.examples/docker-compose-sqlite-storage/compose.yaml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/gatus.svg

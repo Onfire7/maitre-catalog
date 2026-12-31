@@ -1,0 +1,6 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network=host
+Environment="TZ={{ .Settings.TZ }}"
+Volume={{ .Volumes.config }}:/homebridge:Z

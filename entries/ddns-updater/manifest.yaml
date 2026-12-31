@@ -1,0 +1,49 @@
+id: ddns-updater
+name: DDNS Updater
+summary: Keeps your domain's DNS records pointed at your home's public address when it changes, for over 50 DNS providers.
+description: |
+  Most home internet connections get a new public address now and then.
+  DDNS Updater checks the address every five minutes and, when it changes,
+  updates the A and AAAA records you name at your DNS provider: Cloudflare,
+  DuckDNS, Namecheap, Porkbun, Gandi, OVH, Route 53 and over 50 more. Its
+  page shows each record, its address and when it was last updated.
+
+  Maître does not do this itself. If you set your own domain on the Remote
+  tab, the records it asks you to make point at your home's address on the
+  day you make them; install this to keep them, the domain and *.domain,
+  right after that. It is also for any other domain or host name you keep
+  at home.
+
+  Set the records in config.json, in this Service's data folder (Files,
+  then Services): download it, write your provider's settings as the
+  project's documentation shows, upload it again and restart the Service.
+  It starts with no records, and its page has no login.
+icon: icon.svg
+category: network
+image: docker.io/qmcgaw/ddns-updater:v2.10.0@sha256:3e2aa558946b5a293def4d73008fa4651c072b2c12932cecd02126fb23979831
+version: 2.10.0
+project: https://github.com/qdm12/ddns-updater
+exposure: private
+web:
+  port: 8000
+  path: /
+volumes:
+  - name: data
+    path: /updater/data
+    size: small
+settings:
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/DDNS-Updater/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/ddns-updater.svg

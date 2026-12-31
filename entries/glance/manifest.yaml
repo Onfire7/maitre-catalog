@@ -1,0 +1,37 @@
+id: glance
+name: Glance
+summary: A start page of feeds and widgets, from news and RSS to weather, markets and your own sites, all on one screen.
+description: |
+  Glance is a fast, good-looking start page that gathers what you check
+  every day: RSS feeds, Hacker News and Reddit, YouTube channels, the
+  weather, the calendar, stock markets, new releases on GitHub, and
+  whether your own sites are up. Pages, columns and widgets are laid out
+  in one YAML file.
+
+  It starts with a simple page. Change it in glance.yml, in this
+  Service's config folder (Files, then Services); Glance shows the change
+  as soon as the file is saved. Its page has no login.
+icon: icon.svg
+category: tools
+image: docker.io/glanceapp/glance:v0.8.9@sha256:fc61df09f3fcd996df2a860687af6103556bcf88477c9b6a58b2754ef295a24a
+version: 0.8.9
+project: https://github.com/glanceapp/glance
+exposure: private
+web:
+  port: 8080
+  path: /
+volumes:
+  - name: config
+    path: /app/config
+    size: small
+health:
+  http: /api/healthz
+source:
+  from: compose
+  url: https://github.com/glanceapp/glance/blob/v0.8.9/README.md#installation
+  licence: AGPL-3.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/glance.svg

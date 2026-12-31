@@ -1,0 +1,42 @@
+id: beszel-agent
+name: Beszel Agent
+summary: Sends this Node's processor, memory, disk, network and temperature readings to your Beszel hub.
+description: |
+  Beszel's agent reads the Node's processor, memory, disk and network use
+  and its temperatures, and answers the Beszel hub that watches it. It
+  has no page of its own: its graphs are in Beszel.
+
+  Install Beszel first, make its account and choose Add System there. Give
+  this agent the public key the hub shows, then add the system in the
+  hub: host 10.90.0.1 for an agent on the same Node as the hub, or this
+  Node's address, and port 45876. It listens on that port on the Node's
+  own network, so the hub can reach it from another Node too. Without
+  access to the Node's Podman, it shows no figures for each container;
+  the Console has those for each Service.
+icon: icon.svg
+category: tools
+image: docker.io/henrygd/beszel-agent:0.22.0@sha256:9f53c40dc1582e70e756a116b05de91a2fea0e0d418c79795230bb2e047af2f7
+version: 0.22.0
+project: https://github.com/henrygd/beszel
+exposure: private
+volumes:
+  - name: data
+    path: /var/lib/beszel-agent
+    size: small
+settings:
+  - key: KEY
+    label: The hub's public key, from Add System in Beszel (ssh-ed25519 ...)
+    type: text
+    default: ''
+grants:
+  - option: Network=host
+    why: Reads the traffic of the Node's own network interfaces, which a container on Maître's network cannot see, and listens for the hub on port 45876 of the Node, also open on your home network.
+source:
+  from: compose
+  url: https://github.com/henrygd/beszel/blob/v0.22.0/supplemental/docker/agent/docker-compose.yml
+  licence: MIT
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/beszel.svg
