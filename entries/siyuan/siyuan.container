@@ -1,0 +1,7 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network={{ .Network }}
+Environment="SIYUAN_ACCESS_AUTH_CODE={{ .Settings.ACCESS_AUTH_CODE }}"
+Environment="TZ={{ .Settings.TZ }}"
+Volume={{ .Volumes.workspace }}:/siyuan/workspace:Z

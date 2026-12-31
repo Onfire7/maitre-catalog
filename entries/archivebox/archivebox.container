@@ -1,0 +1,14 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network={{ .Network }}
+ShmSize=1073741824
+PidsLimit=2048
+Environment="ADMIN_USERNAME={{ .Settings.ADMIN_USERNAME }}"
+Environment="ADMIN_PASSWORD={{ .Settings.ADMIN_PASSWORD }}"
+Environment=ARCHIVEDOTORG_ENABLED=True
+Environment="BASE_URL=http://{{ .Name }}.local"
+Environment=PERMISSIONS=private
+Environment=PUBLIC_ADD_VIEW=False
+Volume={{ .Volumes.data }}:/data:Z
+Volume={{ .Volumes.tmp }}:/tmp/archivebox:Z

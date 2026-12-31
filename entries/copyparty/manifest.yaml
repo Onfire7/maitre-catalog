@@ -1,0 +1,50 @@
+id: copyparty
+name: copyparty
+summary: 'A file server in one program: upload, browse, play media and share files from the browser, or mount them over WebDAV.'
+description: |
+  copyparty serves a folder to the browser: upload by drag and drop, resume
+  big uploads, browse with thumbnails, play music and video, search, and share
+  links to single files or folders. The same files are reachable over WebDAV,
+  so a computer or phone can mount them as a drive.
+
+  For its files, pick a shared folder, so other Services and Files see what is
+  uploaded. Sign in with the user name you choose at install and the password
+  made up then; anyone else gets no access. More accounts and folders go in a
+  .conf file in the config volume, which copyparty reads at start.
+icon: icon.svg
+category: tools
+image: docker.io/copyparty/ac:1.20.29@sha256:49ce86721f5506dbc4338c565a9a078c93d3ea5d582bfce6b2f0575cffa7b9b1
+version: 1.20.29
+project: https://github.com/9001/copyparty
+exposure: private
+own_login: true
+web:
+  port: 3923
+  path: /
+volumes:
+  - name: config
+    path: /cfg
+  - name: files
+    path: /w
+    size: large
+    shared: true
+settings:
+  - key: ADMIN_USER
+    label: User name to sign in with (letters and digits)
+    type: text
+    default: admin
+  - key: ADMIN_PASSWORD
+    label: Password to sign in with
+    type: password
+    default: generate
+health:
+  http: /.cpr/ico/health
+source:
+  from: compose
+  url: https://github.com/9001/copyparty/blob/v1.20.29/docs/examples/docker/basic-docker-compose/docker-compose.yml
+  licence: MIT
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/copyparty.svg

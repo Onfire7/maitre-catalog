@@ -1,0 +1,9 @@
+[Container]
+Image={{ .Image }}
+Environment="DATABASE_URL=postgresql://postgres:{{ .Settings.DB_PASSWORD }}@db:5432/postgres"
+Environment="NEXTAUTH_SECRET={{ .Settings.NEXTAUTH_SECRET }}"
+Environment="NEXTAUTH_URL=http://{{ .Name }}.local"
+Environment="NEXT_PUBLIC_BASE_URL=http://{{ .Name }}.local"
+Environment=NODE_ENV=production
+Environment="TZ={{ .Settings.TZ }}"
+Volume={{ .Volumes.data }}:/app/.blinko:Z

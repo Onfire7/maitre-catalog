@@ -1,0 +1,6 @@
+[Container]
+Image={{ .Image }}
+RunInit=true
+Exec='sh' '-c' 'apk add tzdata && (ln -s /usr/share/zoneinfo/$$TZ /etc/localtime || true) && echo "0 3 * * * wget -qO- http://app:8080/api/v1/cron/$$STATIC_CRON_TOKEN;echo" | crontab - && exec crond -f -L /dev/stdout'
+Environment="STATIC_CRON_TOKEN={{ .Settings.STATIC_CRON_TOKEN }}"
+Environment="TZ={{ .Settings.TZ }}"

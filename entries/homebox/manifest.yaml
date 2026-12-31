@@ -1,0 +1,40 @@
+id: homebox
+name: Homebox
+summary: 'An inventory of what is in your home: where each thing is, what it cost, its receipts, manuals and warranty.'
+description: |
+  Homebox keeps track of your things by location and label: add items with
+  photos, purchase details, serial numbers, receipts and manuals, find them
+  again by search, and see which warranties are running out. QR labels
+  printed from Homebox open an item or a location from your phone.
+
+  Make an account on the first visit; the first one owns the household, and
+  can invite others to it.
+icon: icon.svg
+category: home
+image: ghcr.io/sysadminsmedia/homebox:0.27.1@sha256:9d0b64776c694f018c0ca06faf52105a33ca376024f46bb58e6ab0e2b728bb61
+version: 0.27.1
+project: https://github.com/sysadminsmedia/homebox
+exposure: private
+own_login: true
+web:
+  port: 7745
+  path: /
+volumes:
+  - name: data
+    path: /data
+settings:
+  - key: HBOX_AUTH_API_KEY_PEPPER
+    label: Key that API keys are hashed with
+    type: password
+    default: generate
+health:
+  http: /api/v1/status
+source:
+  from: compose
+  url: https://github.com/sysadminsmedia/homebox/blob/v0.27.1/docs/src/content/docs/en/quick-start/install.mdx
+  licence: AGPL-3.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/homebox.svg

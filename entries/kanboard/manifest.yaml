@@ -1,0 +1,37 @@
+id: kanboard
+name: Kanboard
+summary: 'A Kanban board for projects: tasks as cards in columns, moved along as work gets done.'
+description: |
+  Kanboard keeps each project as a board of columns and swimlanes, with tasks
+  as cards you drag along. Tasks have subtasks, due dates, comments,
+  attachments and time tracking, and automatic actions move or assign them for
+  you. Plugins add more.
+
+  Sign in as admin with the password admin, then change that password at once
+  under My profile.
+icon: icon.svg
+category: tools
+image: docker.io/kanboard/kanboard:v1.2.60@sha256:b6f8947d588fdb71e2bd7bca22cd9f07ca8b04366265fa20b81ca41b2cd628ce
+version: 1.2.60
+project: https://github.com/kanboard/kanboard
+exposure: private
+own_login: true
+web:
+  port: 80
+  path: /
+volumes:
+  - name: data
+    path: /var/www/app/data
+  - name: plugins
+    path: /var/www/app/plugins
+health:
+  http: /healthcheck.php
+source:
+  from: compose
+  url: https://github.com/kanboard/kanboard/blob/v1.2.60/docker-compose.sqlite.yml
+  licence: MIT
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/kanboard.svg

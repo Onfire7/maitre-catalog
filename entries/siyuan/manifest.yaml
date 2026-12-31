@@ -1,0 +1,44 @@
+id: siyuan
+name: SiYuan
+summary: 'Notes made of blocks, linked both ways and queried like a database, an alternative to Notion and Obsidian.'
+description: |
+  SiYuan keeps notes as blocks you can reference, embed and link in both
+  directions, with an editor that writes Markdown as you type, outlines,
+  databases, PDF annotation, flashcards and exports to Markdown, PDF and Word.
+  Its desktop and mobile apps can sync with it.
+
+  It asks for an access code before it opens: the one made up at install, which
+  you can copy from the Service's settings.
+icon: icon.svg
+category: tools
+image: docker.io/b3log/siyuan:v3.9.1@sha256:c72ce56d873b854ccc7af6c5ada08796c8a926a830b0a6dae35a5c4f8bb28f9f
+version: 3.9.1
+project: https://github.com/siyuan-note/siyuan
+exposure: private
+own_login: true
+web:
+  port: 6806
+  path: /
+volumes:
+  - name: workspace
+    path: /siyuan/workspace
+settings:
+  - key: ACCESS_AUTH_CODE
+    label: Access code
+    type: password
+    default: generate
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /api/system/version
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Siyuan-Note/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/siyuan.svg
