@@ -1,0 +1,19 @@
+[Container]
+Image={{ .Image }}
+Environment=DB_HOST=db
+Environment=DB_NAME=romm
+Environment="DB_PASSWD={{ .Settings.DB_PASSWD }}"
+Environment=DB_USER=romm-user
+Environment=HASHEOUS_API_ENABLED=true
+Environment="IGDB_CLIENT_ID={{ .Settings.IGDB_CLIENT_ID }}"
+Environment="IGDB_CLIENT_SECRET={{ .Settings.IGDB_CLIENT_SECRET }}"
+Environment="RETROACHIEVEMENTS_API_KEY={{ .Settings.RETROACHIEVEMENTS_API_KEY }}"
+Environment="ROMM_AUTH_SECRET_KEY={{ .Settings.ROMM_AUTH_SECRET_KEY }}"
+Environment="SCREENSCRAPER_PASSWORD={{ .Settings.SCREENSCRAPER_PASSWORD }}"
+Environment="SCREENSCRAPER_USER={{ .Settings.SCREENSCRAPER_USER }}"
+Environment="STEAMGRIDDB_API_KEY={{ .Settings.STEAMGRIDDB_API_KEY }}"
+Volume={{ .Volumes.resources }}:/romm/resources:Z
+Volume={{ .Volumes.redis_data }}:/redis-data:Z
+Volume={{ .Volumes.library }}:/romm/library:z
+Volume={{ .Volumes.assets }}:/romm/assets:Z
+Volume={{ .Volumes.config }}:/romm/config:Z

@@ -1,0 +1,13 @@
+[Container]
+Image={{ .Image }}
+HealthCmd=["healthcheck.sh","--connect","--innodb_initialized"]
+HealthInterval=10s
+HealthTimeout=5s
+HealthRetries=5
+HealthStartPeriod=30s
+HealthStartupInterval=10s
+Environment=MARIADB_DATABASE=romm
+Environment="MARIADB_PASSWORD={{ .Settings.DB_PASSWD }}"
+Environment=MARIADB_RANDOM_ROOT_PASSWORD=true
+Environment=MARIADB_USER=romm-user
+Volume={{ .Volumes.mysql }}:/var/lib/mysql:Z
