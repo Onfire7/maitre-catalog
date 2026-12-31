@@ -1,0 +1,41 @@
+id: beszel
+name: Beszel
+summary: Light server monitoring, with history and alerts, for the Node and any other machine you run its agent on.
+description: |
+  Beszel keeps graphs of each machine you add: processor, memory, disks
+  and their speed, network traffic, temperatures and GPUs, each with its
+  history, and alerts you by email, ntfy, Discord, Telegram and many
+  others when one crosses a line you set or stops answering. It is light
+  enough to watch a small server without weighing on it.
+
+  This is the hub, the page. Each machine it watches runs Beszel's agent:
+  on a Node, install Beszel Agent from the Catalog. Make an account on the
+  first visit, then choose Add System; it shows the public key the agent
+  asks for at install. For an agent on the same Node as the hub, give the
+  host as 10.90.0.1 and the port as 45876; for another Node, give that
+  Node's address.
+icon: icon.svg
+category: tools
+image: docker.io/henrygd/beszel:0.22.0@sha256:656c76dd6673ad5ae6455b1eb467f681145822bcaa9269bf7c6841e6241a9fe4
+version: 0.22.0
+project: https://github.com/henrygd/beszel
+exposure: private
+own_login: true
+web:
+  port: 8090
+  path: /
+volumes:
+  - name: data
+    path: /beszel_data
+    size: small
+health:
+  http: /api/health
+source:
+  from: compose
+  url: https://github.com/henrygd/beszel/blob/v0.22.0/supplemental/docker/hub/docker-compose.yml
+  licence: MIT
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/beszel.svg

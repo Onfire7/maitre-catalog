@@ -1,0 +1,7 @@
+[Container]
+Image={{ .Image }}
+Environment="SEARXNG_SECRET={{ .Settings.SEARXNG_SECRET }}"
+Environment="SEARXNG_BASE_URL=http://{{ .Name }}.local/"
+Environment=SEARXNG_VALKEY_URL=valkey://valkey:6379/0
+Volume={{ .Volumes.config }}:/etc/searxng:Z
+Volume={{ .Volumes.cache }}:/var/cache/searxng:Z

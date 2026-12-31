@@ -1,0 +1,8 @@
+[Container]
+Image={{ .Image }}
+RunInit=true
+HealthCmd=["test","-f","/config/config.yaml"]
+HealthInterval=30s
+HealthStartupInterval=1s
+Volume={{ .Volumes.config }}:/config:z
+Exec=sh -c "test -f /config/config.yaml || { echo 'storage:'; echo '  type: sqlite'; echo '  path: /data/data.db'; echo 'endpoints:'; echo '  - name: Gatus'; echo '    group: This Service'; echo '    url: http://{{ .Name }}.local:8080/health'; echo '    interval: 1m'; echo '    conditions:'; echo '      - >-'; echo '        [STATUS] == 200'; echo '      - >-'; echo '        [BODY].status == UP'; } > /config/config.yaml; exec sleep 2147483647"

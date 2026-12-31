@@ -1,0 +1,6 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network={{ .Network }}
+Environment="APP_URL=http://{{ .Name }}.local"
+Volume={{ .Volumes.data }}:/beszel_data:Z

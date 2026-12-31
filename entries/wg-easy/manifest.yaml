@@ -1,0 +1,54 @@
+id: wg-easy
+name: wg-easy
+summary: Your own WireGuard VPN, to reach your home network from anywhere, with a page to add devices by QR code.
+description: |
+  wg-easy runs a WireGuard VPN server on the Node and gives it a simple
+  page: add a phone or laptop, scan its QR code with the WireGuard app (or
+  download its file), and that device can reach your home network, and
+  browse through your home's connection, from anywhere. The page shows
+  who is connected and how much each has sent, and can turn a device off
+  or set when it expires.
+
+  The first visit makes the administrator and asks for the address
+  devices connect to: your home's public address, or a domain pointed at
+  it. Keep the port at 51820. For devices away from home to reach it,
+  turn on "Reachable from the internet" for this Service, and the Node
+  asks your router to forward UDP port 51820; if your router does not
+  allow that, forward the port to the Node yourself.
+icon: icon.svg
+category: network
+image: ghcr.io/wg-easy/wg-easy:15.5.0@sha256:071f79a639e9361123a5e57733107320207b844ddbbd92dfa6962f541fe8aac8
+version: 15.5.0
+project: https://github.com/wg-easy/wg-easy
+exposure: private
+own_login: true
+host_ports:
+  - 51820/udp
+port_forward: true
+web:
+  port: 51821
+  path: /
+volumes:
+  - name: config
+    path: /etc/wireguard
+    size: small
+grants:
+  - option: AddCapability=NET_ADMIN
+    why: Makes the WireGuard network interface and sets its addresses and routes, inside its own container.
+  - option: AddCapability=NET_RAW
+    why: Sets the firewall rules, inside its own container, that let VPN devices out through the Node; its firewall tool (iptables) needs raw sockets for that, as wg-easy's own guide to Podman says.
+  - option: Sysctl=net.ipv4.ip_forward=1
+    why: Lets its container pass traffic between the VPN and the network, which is what a VPN server does. It changes only the container's own network, not the Node's.
+  - option: Sysctl=net.ipv4.conf.all.src_valid_mark=1
+    why: WireGuard marks its own packets to route them; this lets the container's network honour those marks. It changes only the container's own network.
+health:
+  http: /
+source:
+  from: compose
+  url: https://github.com/wg-easy/wg-easy/blob/v15.5.0/docker-compose.yml
+  licence: AGPL-3.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/wireguard.svg

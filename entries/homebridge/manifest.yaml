@@ -1,0 +1,45 @@
+id: homebridge
+name: Homebridge
+summary: Adds smart-home devices that don't support HomeKit to Apple Home.
+description: |
+  Homebridge lets the Home app on your iPhone, iPad and Mac control devices
+  that Apple does not support: thousands of plugins, written by its
+  community, bridge Ring, Nest, Tuya, Shelly, Philips Hue, TP-Link and many
+  more brands to HomeKit. Install and set up plugins from its page, then
+  add Homebridge to Apple Home with the code it shows.
+
+  Make an account on the first visit. It runs on the Node's own network,
+  so its page is also open on your home network at the Node's address,
+  port 8581.
+icon: icon.svg
+category: home
+image: docker.io/homebridge/homebridge:2026-12-22@sha256:3d3a8e879f5ac59800b666a779b24ce5f1fb7cf3a1b418175907a25aaf50bf62
+version: 2026-12-22
+project: https://github.com/homebridge/homebridge
+exposure: private
+own_login: true
+web:
+  port: 8581
+  path: /
+volumes:
+  - name: config
+    path: /homebridge
+settings:
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+grants:
+  - option: Network=host
+    why: Apple Home finds Homebridge, and pairs with it, by its announcements on your home network (mDNS), which only reach a container on the Node's own network. Many plugins also find their devices the same way. Its page is then also open on your home network at the Node's address, port 8581.
+health:
+  http: /
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Homebridge/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/homebridge.svg

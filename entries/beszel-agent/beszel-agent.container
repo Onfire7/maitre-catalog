@@ -1,0 +1,7 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network=host
+Environment=LISTEN=45876
+Environment="KEY={{ .Settings.KEY }}"
+Volume={{ .Volumes.data }}:/var/lib/beszel-agent:Z

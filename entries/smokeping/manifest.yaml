@@ -1,0 +1,48 @@
+id: smokeping
+name: SmokePing
+summary: Graphs the latency and packet loss to the hosts you choose, around the clock, so a flaky connection shows itself.
+description: |
+  SmokePing pings a list of hosts every few minutes and keeps the results
+  for months, drawn as its well-known "smoke" graphs: the median latency,
+  how much it varied, and the packets lost. Use it to see when your
+  internet connection, your Wi-Fi or a device at home misbehaves, and to
+  show your provider.
+
+  It starts with a list of well-known sites. Change it in the Targets file
+  of this Service's config folder (Files, then Services), then restart
+  the Service. Its page has no login.
+icon: icon.png
+category: network
+image: docker.io/linuxserver/smokeping:2.9.0@sha256:c5f23a8d4ae609b02180a25d6b76f5667064f084ffdabb6aa98c06fd66d811a0
+version: 2.9.0
+project: https://github.com/oetiker/SmokePing
+exposure: private
+web:
+  port: 80
+  path: /
+volumes:
+  - name: config
+    path: /config
+    size: small
+  - name: data
+    path: /data
+    size: small
+settings:
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+grants:
+  - option: AddCapability=NET_RAW
+    why: Sends the pings it measures with. Its ping program (fping) needs raw network sockets, which Podman leaves out of a container unless it is allowed; without it no measurement runs.
+health:
+  http: /
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Smokeping/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/png/smokeping.png

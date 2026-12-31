@@ -1,0 +1,7 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network={{ .Network }}
+Volume={{ .Volumes.config }}:/app/config:Z
+Entrypoint=/bin/sh
+Exec=-c "test -f /app/config/glance.yml || { echo 'pages:'; echo '  - name: Home'; echo '    columns:'; echo '      - size: small'; echo '        widgets:'; echo '          - type: calendar'; echo '            first-day-of-week: monday'; echo '          - type: rss'; echo '            limit: 10'; echo '            collapse-after: 3'; echo '            cache: 12h'; echo '            feeds:'; echo '              - url: https://selfh.st/rss/'; echo '                title: selfh.st'; echo '      - size: full'; echo '        widgets:'; echo '          - type: search'; echo '            search-engine: duckduckgo'; echo '          - type: group'; echo '            widgets:'; echo '              - type: hacker-news'; echo '              - type: lobsters'; echo '          - type: releases'; echo '            cache: 1d'; echo '            repositories:'; echo '              - glanceapp/glance'; } > /app/config/glance.yml; exec /app/glance --config /app/config/glance.yml"

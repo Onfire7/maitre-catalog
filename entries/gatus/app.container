@@ -1,0 +1,4 @@
+[Container]
+Image={{ .Image }}
+Volume={{ .Volumes.config }}:/config:z
+Volume={{ .Volumes.data }}:/data:Z

@@ -1,0 +1,33 @@
+id: web-check
+name: Web Check
+summary: Everything public about a website in one report, from its DNS and certificate to its headers and open ports.
+description: |
+  Web Check looks a website up from the outside and puts what anyone can
+  learn about it on one page: its addresses and DNS records, TLS
+  certificate, HTTP headers and cookies, security settings, open ports,
+  redirects, the server's location, what it is built with, and more.
+  Use it to check your own sites, or ones you are unsure of.
+
+  A few checks need keys for outside services (Google, Shodan and others);
+  without them those checks are skipped and the rest still run. It keeps
+  nothing and has no accounts.
+icon: icon.svg
+category: network
+image: docker.io/lissy93/web-check:2.4.12@sha256:8c9696c079661baa5bcd20b7594012779102b6ec8cdfed956fd159d58597345a
+version: 2.4.12
+project: https://github.com/Lissy93/web-check
+exposure: private
+web:
+  port: 3000
+  path: /
+health:
+  http: /healthz
+source:
+  from: compose
+  url: https://github.com/Lissy93/web-check/blob/2.4.12/docker-compose.yml
+  licence: MIT
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/web-check.svg

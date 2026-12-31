@@ -1,0 +1,8 @@
+[Container]
+Image={{ .Image }}
+Environment="DATABASE_URL=postgres://miniflux:{{ .Settings.DB_PASSWORD }}@db/miniflux?sslmode=disable"
+Environment=RUN_MIGRATIONS=1
+Environment=CREATE_ADMIN=1
+Environment="ADMIN_USERNAME={{ .Settings.ADMIN_USERNAME }}"
+Environment="ADMIN_PASSWORD={{ .Settings.ADMIN_PASSWORD }}"
+Environment="BASE_URL=http://{{ .Name }}.local"
