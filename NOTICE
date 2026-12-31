@@ -10,16 +10,20 @@ Icons
 dashboard-icons by Homarr Labs (https://github.com/homarr-labs/dashboard-icons), Apache License 2.0:
   actual-budget: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/actual-budget.svg
   adguard-home: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/adguard-home.svg
+  archivebox: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/archivebox.svg
   audiobookshelf: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/audiobookshelf.svg
   bazarr: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/bazarr.svg
+  bentopdf: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/bentopdf.svg
   bookstack: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/bookstack.svg
   calibre-web: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/calibre-web.svg
   changedetection: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/changedetection.svg
   code-server: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/png/code-server.png
   convertx: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/png/convertx.png
+  copyparty: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/copyparty.svg
   dashy: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/png/dashy.png
   deluge: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/deluge.svg
   docmost: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/png/docmost.png
+  docuseal: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/docuseal.svg
   dokuwiki: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/dokuwiki.svg
   drawio: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/diagrams-net.svg
   duplicati: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/duplicati.svg
@@ -28,6 +32,7 @@ dashboard-icons by Homarr Labs (https://github.com/homarr-labs/dashboard-icons),
   etherpad: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/etherpad.svg
   excalidraw: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/excalidraw.svg
   filebrowser: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/filebrowser.svg
+  firefly-iii: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/firefly-iii.svg
   flaresolverr: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/flaresolverr.svg
   focalboard: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/focalboard.svg
   forgejo: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/forgejo.svg
@@ -43,6 +48,7 @@ dashboard-icons by Homarr Labs (https://github.com/homarr-labs/dashboard-icons),
   heimdall: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/heimdall.svg
   homarr: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/homarr.svg
   home-assistant: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/home-assistant.svg
+  homebox: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/homebox.svg
   homepage: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/png/homepage.png
   immich: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/immich.svg
   it-tools: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/it-tools.svg
@@ -50,6 +56,7 @@ dashboard-icons by Homarr Labs (https://github.com/homarr-labs/dashboard-icons),
   jellyseerr: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/jellyseerr.svg
   jellystat: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/jellystat.svg
   joplin: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/joplin.svg
+  kanboard: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/kanboard.svg
   karakeep: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/karakeep.svg
   kavita: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/kavita.svg
   kitchenowl: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/kitchenowl.svg
@@ -85,6 +92,8 @@ dashboard-icons by Homarr Labs (https://github.com/homarr-labs/dashboard-icons),
   radarr: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/radarr.svg
   readeck: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/readeck.svg
   sabnzbd: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/sabnzbd.svg
+  silverbullet: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/png/silverbullet.png
+  siyuan: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/siyuan.svg
   sonarr: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/svg/sonarr.svg
   speedtest-tracker: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/83f32e08257b66fbd971ac8d7645f5b38d52e85d/png/speedtest-tracker.png
   stash: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/59f1e9a4108f4f510f41e9588f078631de1e1405/svg/stash.svg
@@ -107,6 +116,7 @@ Lychee by LycheeOrg (https://github.com/LycheeOrg/Lychee), MIT License:
   lychee: https://raw.githubusercontent.com/LycheeOrg/Lychee/901424065ee643fbe295853a3e3b54239fb1d4e6/public/img/logo4.svg
 
 selfh.st/icons by selfh.st (https://github.com/selfhst/icons), Creative Commons Attribution 4.0 International (CC BY 4.0):
+  blinko: https://raw.githubusercontent.com/selfhst/icons/d040c8a974cf543814b1fc10f403ebe0614295fd/svg/blinko.svg
   t3-code: https://raw.githubusercontent.com/selfhst/icons/87a5dfd901a341e271eb453ffebce6c5a88c308e/svg/t3-code.svg
 
 Converted entries
@@ -163,6 +173,8 @@ CasaOS AppStore by IceWhale Technology (https://github.com/IceWhaleTech/CasaOS-A
   actual-budget: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/ActualBudget/docker-compose.yml, Apache-2.0
   audiobookshelf: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/Audiobookshelf/docker-compose.yml, Apache-2.0
   bazarr: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/Bazarr/docker-compose.yml, Apache-2.0
+  bentopdf: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/BentoPDF/docker-compose.yml, Apache-2.0
+  blinko: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Blinko/docker-compose.yml, Apache-2.0
   calibre-web: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/Calibre-web/docker-compose.yml, Apache-2.0
   convertx: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/b14a0586a972c24b70da43a776ce6cd78b593f59/Apps/ConvertX/docker-compose.yml, Apache-2.0
   deluge: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/b14a0586a972c24b70da43a776ce6cd78b593f59/Apps/Deluge/docker-compose.yml, Apache-2.0
@@ -196,6 +208,7 @@ CasaOS AppStore by IceWhale Technology (https://github.com/IceWhaleTech/CasaOS-A
   qbittorrent: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/qBittorrent/docker-compose.yml, Apache-2.0
   radarr: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/Radarr/docker-compose.yml, Apache-2.0
   sabnzbd: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/b14a0586a972c24b70da43a776ce6cd78b593f59/Apps/Sabnzbd/docker-compose.yml, Apache-2.0
+  siyuan: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Siyuan-Note/docker-compose.yml, Apache-2.0
   sonarr: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/Sonarr/docker-compose.yml, Apache-2.0
   syncthing: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/Syncthing/docker-compose.yml, Apache-2.0
   tautulli: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/Tautulli/docker-compose.yml, Apache-2.0
@@ -205,6 +218,13 @@ CasaOS AppStore by IceWhale Technology (https://github.com/IceWhaleTech/CasaOS-A
   wallabag: converted from https://github.com/IceWhaleTech/CasaOS-AppStore/blob/9619b7090994557756e9b4f6f439d0c3deda4e2e/Apps/Wallabag/docker-compose.yml, Apache-2.0
 
 From projects' own Compose files, each under the licence named:
+  archivebox: converted from https://github.com/ArchiveBox/ArchiveBox/blob/v0.9.77/docker-compose.yml, MIT
+  copyparty: converted from https://github.com/9001/copyparty/blob/v1.20.29/docs/examples/docker/basic-docker-compose/docker-compose.yml, MIT
+  docuseal: converted from https://github.com/docusealco/docuseal/blob/3.4.5/docker-compose.yml, AGPL-3.0
+  firefly-iii: converted from https://github.com/firefly-iii/docker/blob/30265ce2c6035cdb0c63d37d42ada131d8e01d28/docker-compose.yml, AGPL-3.0
+  homebox: converted from https://github.com/sysadminsmedia/homebox/blob/v0.27.1/docs/src/content/docs/en/quick-start/install.mdx, AGPL-3.0
+  kanboard: converted from https://github.com/kanboard/kanboard/blob/v1.2.60/docker-compose.sqlite.yml, MIT
+  silverbullet: converted from https://github.com/silverbulletmd/silverbullet/blob/3.0.1/docs/Administration/Server/Docker.md, MIT
   stash: converted from https://raw.githubusercontent.com/stashapp/stash/v0.32.0/docker/production/docker-compose.yml, AGPL-3.0
 
 Each converted entry's CONVERSION.md says what was changed from the file it

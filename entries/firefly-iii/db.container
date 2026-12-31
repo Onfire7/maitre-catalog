@@ -1,0 +1,13 @@
+[Container]
+Image={{ .Image }}
+HealthCmd=["healthcheck.sh","--connect","--innodb_initialized"]
+HealthInterval=10s
+HealthTimeout=5s
+HealthRetries=5
+HealthStartPeriod=30s
+HealthStartupInterval=10s
+Environment=MYSQL_DATABASE=firefly
+Environment="MYSQL_PASSWORD={{ .Settings.DB_PASSWORD }}"
+Environment=MYSQL_RANDOM_ROOT_PASSWORD=yes
+Environment=MYSQL_USER=firefly
+Volume={{ .Volumes.db }}:/var/lib/mysql:Z

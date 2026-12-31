@@ -1,0 +1,35 @@
+id: silverbullet
+name: SilverBullet
+summary: 'Markdown notes that link to each other, with queries and scripts written in the notes themselves.'
+description: |
+  SilverBullet is a notebook of Markdown pages, edited in the browser and
+  kept as plain files. Pages link to each other, and a page can query the
+  others (every open task, every page tagged "meeting") or run Lua scripts
+  that add commands and widgets. It works offline and syncs when you are back.
+
+  On the first visit, SilverBullet's setup makes the administrator account and
+  your first space.
+icon: icon.png
+category: tools
+image: ghcr.io/silverbulletmd/silverbullet:3.0.1@sha256:c6604f0daef79a842bbee366abb843f88723c4b0504549078da56778a9d854b4
+version: 3.0.1
+project: https://github.com/silverbulletmd/silverbullet
+exposure: private
+own_login: true
+web:
+  port: 3000
+  path: /
+volumes:
+  - name: data
+    path: /data
+health:
+  http: /.instance
+source:
+  from: compose
+  url: https://github.com/silverbulletmd/silverbullet/blob/3.0.1/docs/Administration/Server/Docker.md
+  licence: MIT
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/png/silverbullet.png

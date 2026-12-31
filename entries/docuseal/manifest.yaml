@@ -1,0 +1,36 @@
+id: docuseal
+name: DocuSeal
+summary: 'Send documents to be signed, and sign them, in the browser: an alternative to DocuSign.'
+description: |
+  DocuSeal turns a PDF or Word file into a form with signature, date, text
+  and checkbox fields, sends it to the people who must fill it in, and keeps
+  the signed copy with an audit log. Signers need no account; they open a
+  link and sign on their phone or computer.
+
+  On the first visit, make the administrator and give the app's address,
+  http://<the Service's name>.local. To send invitations by email, set up
+  SMTP under Settings, Email; without it, copy each signing link yourself.
+icon: icon.svg
+category: tools
+image: docker.io/docuseal/docuseal:3.4.5@sha256:6656895f8a5cb2c260844a823b7ed6159fc8e641eaf72f81a518d89f8d636de2
+version: 3.4.5
+project: https://github.com/docusealco/docuseal
+exposure: private
+own_login: true
+web:
+  port: 3000
+  path: /
+volumes:
+  - name: data
+    path: /data/docuseal
+health:
+  http: /up
+source:
+  from: compose
+  url: https://github.com/docusealco/docuseal/blob/3.4.5/docker-compose.yml
+  licence: AGPL-3.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/docuseal.svg

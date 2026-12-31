@@ -1,0 +1,12 @@
+[Container]
+Image={{ .Image }}
+HealthCmd=["pg_isready","-U","postgres","-d","postgres"]
+HealthInterval=5s
+HealthTimeout=10s
+HealthRetries=5
+HealthStartupInterval=5s
+Environment=POSTGRES_DB=postgres
+Environment="POSTGRES_PASSWORD={{ .Settings.DB_PASSWORD }}"
+Environment=POSTGRES_USER=postgres
+Environment="TZ={{ .Settings.TZ }}"
+Volume={{ .Volumes.postgres }}:/var/lib/postgresql/data:Z

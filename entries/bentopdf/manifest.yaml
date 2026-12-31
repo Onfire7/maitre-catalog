@@ -1,0 +1,29 @@
+id: bentopdf
+name: BentoPDF
+summary: 'Over 50 PDF tools that run in your browser: merge, split, convert, sign and more.'
+description: |
+  BentoPDF merges, splits, reorders, rotates, compresses, signs, redacts and
+  converts PDFs, runs OCR and edits forms and metadata. All of it happens in
+  your browser: the Service only serves the page, and your files are never
+  uploaded to it. It keeps no data and has no login.
+icon: icon.svg
+category: tools
+image: ghcr.io/alam00000/bentopdf-simple:2.8.12@sha256:f96da8c4a347880b891d66aa2ebfa6b63f76277dafcfcdfa40c8e6b92c59ef44
+version: 2.8.12
+project: https://github.com/alam00000/bentopdf
+exposure: private
+own_login: false
+web:
+  port: 8080
+  path: /
+health:
+  http: /
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/BentoPDF/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/bentopdf.svg

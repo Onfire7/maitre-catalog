@@ -1,0 +1,58 @@
+id: blinko
+name: Blinko
+summary: 'Short notes jotted as cards, in Markdown, found again by tag, search or by asking an AI about them.'
+description: |
+  Blinko is for thoughts caught in the moment: short notes written as cards
+  in Markdown, tagged, and kept apart from the longer notes they grow into.
+  Search finds them by words, and with an AI model you connect (OpenAI,
+  Ollama or another) by meaning, or you can ask questions of your notes.
+  Its apps for desktop and phone can use it as their server.
+
+  Make an account on the first visit; the first one is the administrator.
+icon: icon.svg
+category: tools
+version: 1.8.9
+project: https://github.com/blinkospace/blinko
+exposure: private
+own_login: true
+web:
+  port: 1111
+  path: /
+  component: app
+volumes:
+  - name: data
+    path: /app/.blinko
+  - name: postgres
+    path: /var/lib/postgresql/data
+settings:
+  - key: DB_PASSWORD
+    label: Database password
+    type: password
+    default: generate
+  - key: NEXTAUTH_SECRET
+    label: Sign-in key
+    type: password
+    default: generate
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /
+components:
+  - name: app
+    image: docker.io/blinkospace/blinko:1.8.9@sha256:ebbdcc375451570fad37319dea443c062d2a451a45d4f2ee0d98189d4b7615a5
+    after:
+      - db
+  - name: db
+    image: docker.io/library/postgres:14@sha256:c0e9c0e9bac7e4c1834b698217a03ee5c708de30d313c84a506972de0e24b059
+    wait_healthy: true
+source:
+  from: casaos
+  url: https://github.com/IceWhaleTech/CasaOS-AppStore/blob/00d7a65411ac33e7105883c4b9fa78704527e8cf/Apps/Blinko/docker-compose.yml
+  licence: Apache-2.0
+  converted: "2026-12-31"
+  icon:
+    pack: selfh.st/icons
+    licence: CC-BY-4.0
+    url: https://raw.githubusercontent.com/selfhst/icons/d040c8a974cf543814b1fc10f403ebe0614295fd/svg/blinko.svg

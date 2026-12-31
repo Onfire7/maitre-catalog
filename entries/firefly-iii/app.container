@@ -1,0 +1,24 @@
+[Container]
+Image={{ .Image }}
+StopSignal=SIGINT
+HealthCmd=["curl","--silent","--fail","http://localhost:8080/health"]
+HealthInterval=10s
+HealthTimeout=5s
+HealthRetries=5
+HealthStartPeriod=60s
+HealthStartupInterval=5s
+Environment=APP_ENV=production
+Environment=APP_DEBUG=false
+Environment="APP_KEY={{ .Settings.APP_KEY }}"
+Environment="APP_URL=http://{{ .Name }}.local"
+Environment=TRUSTED_PROXIES=**
+Environment=DB_CONNECTION=mysql
+Environment=DB_HOST=db
+Environment=DB_PORT=3306
+Environment=DB_DATABASE=firefly
+Environment=DB_USERNAME=firefly
+Environment="DB_PASSWORD={{ .Settings.DB_PASSWORD }}"
+Environment=MAIL_MAILER=log
+Environment="STATIC_CRON_TOKEN={{ .Settings.STATIC_CRON_TOKEN }}"
+Environment="TZ={{ .Settings.TZ }}"
+Volume={{ .Volumes.upload }}:/var/www/html/storage/upload:Z,U

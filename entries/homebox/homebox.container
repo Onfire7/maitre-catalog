@@ -1,0 +1,10 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network={{ .Network }}
+Environment="HBOX_AUTH_API_KEY_PEPPER={{ .Settings.HBOX_AUTH_API_KEY_PEPPER }}"
+Environment=HBOX_LOG_FORMAT=text
+Environment=HBOX_LOG_LEVEL=info
+Environment=HBOX_OPTIONS_ALLOW_ANALYTICS=false
+Environment=HBOX_WEB_MAX_UPLOAD_SIZE=10
+Volume={{ .Volumes.data }}:/data:Z

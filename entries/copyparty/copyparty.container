@@ -1,0 +1,9 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network={{ .Network }}
+StopTimeout=15s
+Environment=PYTHONUNBUFFERED=1
+Volume={{ .Volumes.config }}:/cfg:Z
+Volume={{ .Volumes.files }}:/w:z
+Exec=-a "{{ .Settings.ADMIN_USER }}:{{ .Settings.ADMIN_PASSWORD }}" -v "/w::rwmda,{{ .Settings.ADMIN_USER }}" --hist /cfg/hists -e2dsa -e2ts --xff-src lan

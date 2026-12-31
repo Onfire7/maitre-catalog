@@ -1,0 +1,6 @@
+[Container]
+Image={{ .Image }}
+ContainerName={{ .Name }}
+Network={{ .Network }}
+Volume={{ .Volumes.data }}:/var/www/app/data:Z
+Volume={{ .Volumes.plugins }}:/var/www/app/plugins:Z

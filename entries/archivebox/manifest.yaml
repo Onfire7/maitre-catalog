@@ -1,0 +1,51 @@
+id: archivebox
+name: ArchiveBox
+summary: 'Save web pages to keep: their HTML, a PDF, a screenshot, and the media and text in them.'
+description: |
+  ArchiveBox saves the pages you give it, one link, a list or your browser's
+  bookmarks, in several forms at once: the page's HTML and a single-file copy,
+  a PDF and a screenshot, its readable text, and the video, audio and
+  subtitles it holds. It can follow an RSS feed or a site on a schedule, search
+  everything it has kept, and runs the whole time in one container.
+
+  Sign in at /admin with the user and password set at install. What you save
+  is private to those signed in, until you change Permissions under the
+  admin's Config. Every link is also sent to the Internet Archive to be saved
+  there; turn that off with ARCHIVEDOTORG_ENABLED in the same place.
+icon: icon.svg
+category: tools
+image: docker.io/archivebox/archivebox:0.9.77@sha256:f63170551ec48d7aa087c71e2d093156dbf4b4ed8680e2f97f22483e3bc71e55
+version: 0.9.77
+project: https://github.com/ArchiveBox/ArchiveBox
+exposure: private
+own_login: true
+web:
+  port: 5797
+  path: /
+volumes:
+  - name: data
+    path: /data
+    size: large
+  - name: tmp
+    path: /tmp/archivebox
+    scratch: temporary
+settings:
+  - key: ADMIN_USERNAME
+    label: Administrator's user name
+    type: text
+    default: admin
+  - key: ADMIN_PASSWORD
+    label: Administrator's password
+    type: password
+    default: generate
+health:
+  http: /health/
+source:
+  from: compose
+  url: https://github.com/ArchiveBox/ArchiveBox/blob/v0.9.77/docker-compose.yml
+  licence: MIT
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/archivebox.svg

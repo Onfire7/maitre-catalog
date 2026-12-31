@@ -1,0 +1,70 @@
+id: firefly-iii
+name: Firefly III
+summary: 'A personal finance manager: accounts, budgets, bills and reports of where your money goes.'
+description: |
+  Firefly III keeps track of your money by double-entry bookkeeping: your bank
+  accounts, credit cards and savings, each transaction with its category and
+  tags, budgets for each month, bills and their due dates, piggy banks for
+  saving up, and reports and charts of where it went. Rules sort new
+  transactions for you, and recurring ones are made on schedule. Its Data
+  Importer, a separate app, reads bank exports into it.
+
+  The first visit registers the first account, which becomes the
+  administrator. Sending email is off; Firefly III writes its messages to its
+  log instead.
+icon: icon.svg
+category: tools
+version: 6.7.25
+project: https://github.com/firefly-iii/firefly-iii
+exposure: private
+own_login: true
+web:
+  port: 8080
+  path: /
+  component: app
+volumes:
+  - name: db
+    path: /var/lib/mysql
+  - name: upload
+    path: /var/www/html/storage/upload
+settings:
+  - key: APP_KEY
+    label: Encryption key (32 characters)
+    type: password
+    default: generate
+  - key: DB_PASSWORD
+    label: Database password
+    type: password
+    default: generate
+  - key: STATIC_CRON_TOKEN
+    label: Token of the daily cron job (32 characters)
+    type: password
+    default: generate
+  - key: TZ
+    label: Time zone
+    type: timezone
+    default: auto
+health:
+  http: /health
+components:
+  - name: app
+    image: docker.io/fireflyiii/core:version-6.7.25@sha256:725ab52491ee85353234440e831e649b6bf35de84c6d2ee283324cfe055f0d60
+    after:
+      - db
+    wait_healthy: true
+  - name: cron
+    image: docker.io/library/alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
+    after:
+      - app
+  - name: db
+    image: docker.io/library/mariadb:12.3.4@sha256:b34e1f2b9d369e43e98f3345357ad009bbbe05ccba97c83f1ee616b6f614d021
+    wait_healthy: true
+source:
+  from: compose
+  url: https://github.com/firefly-iii/docker/blob/30265ce2c6035cdb0c63d37d42ada131d8e01d28/docker-compose.yml
+  licence: AGPL-3.0
+  converted: "2026-12-31"
+  icon:
+    pack: dashboard-icons
+    licence: Apache-2.0
+    url: https://raw.githubusercontent.com/homarr-labs/dashboard-icons/d48edaaa9ee9ba390294d558e30497944d43532a/svg/firefly-iii.svg
